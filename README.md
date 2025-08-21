@@ -1,4 +1,5 @@
 # Notion MCP Integration
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/danhilse/notion_mcp)](https://archestra.ai/mcp-catalog/danhilse__notion_mcp)
 
 A simple Model Context Protocol (MCP) server that integrates with Notion's API to manage my personal todo list through Claude. This is a basic implementation tailored specifically for my minimalist todo list setup in Notion.
 
